@@ -1,0 +1,7 @@
+Tool,Primary Use Case,Runs Locally in Browser,Pricing Model (2026),Preserves Original Voice/Timbre,MIDI-to-JSON / SMF Export,Target URL
+EditMIDI Suno Section Repair,Fix out-of-key bars in Suno songs without regenerating the track,Yes (Web Audio API),$19 30-Day Pass / $49 yr / $149 Commercial,Yes (Targeted Bar Window + Crossfade),Yes (SMF Type 0/1 + WAV + JSON),https://editmidi.com/tools/suno-section-repair
+EditMIDI Online Piano Roll,Browser-native MIDI editor & chord/key detector for Chromebook/DAW,Yes (Zero Install),Free core workbench + Paid Studio Pass,N/A (MIDI),Yes (.mid / CSV / JSON),https://editmidi.com/midi-editor
+EditMIDI Track Merger,Merge multi-track .mid Standard MIDI Files without BPM drift,Yes (Zero Upload),Free core workbench + Paid Studio Pass,N/A (MIDI),Yes (SMF Type 1),https://editmidi.com/midi-merge
+Suno Built-in Replace Section,Full AI regeneration of song segment,No (Cloud GPU),$10/mo Pro (credit consumption),Variable (often drifts timbre/melody),Limited,https://suno.com
+iZotope RX Standard,Desktop spectral audio repair suite,No (Desktop install),$399 one-time,Yes (Manual spectral edit),No,https://www.izotope.com
+BandLab Studio,Cloud collaborative DAW,Cloud session,Free / Membership,Partial,Basic .mid export,https://www.bandlab.com
